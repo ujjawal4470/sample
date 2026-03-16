@@ -1,0 +1,7 @@
+print("Hello, World!")
+print("Welcome to Python programming.")
+print("This is a simple Python script.")
+print("You can run this code to see the output.")
+print("Python is a versatile language used for various applications.")
+print("Feel free to modify this code and experiment with it.")
+print("Happy coding!")
